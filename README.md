@@ -14,7 +14,7 @@ function member() {
 
 member();
 
-new MutationObserver(nettoyer).observe(document.documentElement, {
+new MutationObserver(member).observe(document.documentElement, {
   childList: true,
   subtree: true,
   attributes: true,
